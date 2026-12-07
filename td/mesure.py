@@ -1,4 +1,5 @@
 """Mesurer de la même façon pour tout le monde : plusieurs exécutions, médiane et 95e centile."""
+import platform
 import statistics
 import multiprocessing
 import time
@@ -50,7 +51,7 @@ def charge(operation, concurrences=(1, 4, 16), duree_s=3.0, preparer=None):
     est bien celle de la base. `preparer()`, s'il est donné, est appelé une fois dans chaque processus et son
     résultat passé à `operation` (par exemple une connexion propre au client). Rend une ligne par niveau.
     """
-    mp = multiprocessing.get_context("fork")     # les fonctions du notebook sont héritées, sans être copiées
+    mp = multiprocessing.get_context("fork")
     lignes = []
     for c in concurrences:
         file = mp.Queue()

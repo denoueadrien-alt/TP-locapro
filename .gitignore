@@ -3,3 +3,5 @@ __pycache__/
 codes_secours.*
 dump.rdb
 .results_avant_test/
+
+*pycharm-support-libs.zip
