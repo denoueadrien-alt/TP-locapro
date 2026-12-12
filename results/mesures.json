@@ -42,5 +42,19 @@
     "expérience : cache de 5 s, tarif périmé (s)": 5.0,
     "expérience : cache de 10 s, tarif périmé (s)": 10.1,
     "expérience : cache de 30 s, tarif périmé (s)": 30.2
+  },
+  "etape 4": {
+    "débit d'écriture (événements par seconde)": 7979,
+    "20 dernières pages d'un client (ms)": 0.861,
+    "requête hors clé avec ALLOW FILTERING (ms)": 39.204,
+    "lecture ONE, 3 nœuds en service": "répond (1.068 ms)",
+    "lecture QUORUM, 3 nœuds en service": "répond (1.598 ms)",
+    "lecture ALL, 3 nœuds en service": "répond (1.548 ms)",
+    "expérience : écriture de la seconde table (événements par s)": 7558,
+    "expérience : lignes retournées pour l'équipement 7": 1,
+    "expérience : requête sur la seconde table (ms)": 1.236,
+    "lecture ONE, 2 nœuds en service": "répond (0.969 ms)",
+    "lecture QUORUM, 2 nœuds en service": "répond (1.353 ms)",
+    "lecture ALL, 2 nœuds en service": "ÉCHEC (NoHostAvailable)"
   }
 }
